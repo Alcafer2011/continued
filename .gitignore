@@ -1,0 +1,13 @@
+# Environment variables with API keys
+.env
+.env.local
+.env.*.local
+
+# Continue cache and session files
+index/
+sessions/
+dev_data/
+
+# OS files
+.DS_Store
+Thumbs.db
